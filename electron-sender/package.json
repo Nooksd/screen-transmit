@@ -1,0 +1,15 @@
+{
+  "name": "screen-capture-electron",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "@microsoft/signalr": "^9.0.6",
+    "electron": "^27.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
